@@ -1,0 +1,66 @@
+source,ligand_id,dataset_acid_M,element,D_in_publication,location
+31,65,3.0,La,.112,Fig. 6 (read from plot)
+31,65,3.0,Ce,.113,Fig. 6 (read from plot)
+31,65,3.0,Pr,.107,Fig. 6 (read from plot)
+31,65,3.0,Nd,.105,Fig. 6 (read from plot)
+31,65,3.0,Sm,.095,Fig. 6 (read from plot)
+31,65,3.0,Eu,.081,Fig. 6 (read from plot)
+31,65,3.0,Gd,.054,Fig. 6 (read from plot)
+31,65,3.0,Tb,.064,Fig. 6 (read from plot)
+31,65,3.0,Dy,.064,Fig. 6 (read from plot)
+31,65,3.0,Ho,.070,Fig. 6 (read from plot)
+31,65,3.0,Er,.067,Fig. 6 (read from plot)
+31,65,3.0,Tm,.067,Fig. 6 (read from plot)
+31,65,3.0,Yb,.059,Fig. 6 (read from plot)
+31,65,3.0,Lu,.068,Fig. 6 (read from plot)
+31,65,2.0,La,.034,Fig. 6 (read from plot)
+31,65,2.0,Ce,.033,Fig. 6 (read from plot)
+31,65,2.0,Pr,.030,Fig. 6 (read from plot)
+31,65,2.0,Nd,.028,Fig. 6 (read from plot)
+31,65,2.0,Sm,.025,Fig. 6 (read from plot)
+31,65,2.0,Eu,.022,Fig. 6 (read from plot)
+31,65,2.0,Gd,.017,Fig. 6 (read from plot)
+31,65,2.0,Tb,.017,Fig. 6 (read from plot)
+31,65,2.0,Dy,.018,Fig. 6 (read from plot)
+31,65,2.0,Ho,.019,Fig. 6 (read from plot)
+31,65,2.0,Er,.0185,Fig. 6 (read from plot)
+31,65,2.0,Tm,.0185,Fig. 6 (read from plot)
+31,65,2.0,Yb,.0101,Fig. 6 (read from plot)
+31,65,2.0,Lu,.017,Fig. 6 (read from plot)
+31,66,5.0,La,.045,Fig. 6 (read from plot)
+31,66,5.0,Ce,.040,Fig. 6 (read from plot)
+31,66,5.0,Pr,.036,Fig. 6 (read from plot)
+31,66,5.0,Nd,.034,Fig. 6 (read from plot)
+31,66,5.0,Sm,.026,Fig. 6 (read from plot)
+31,66,5.0,Eu,.025,Fig. 6 (read from plot)
+31,66,5.0,Gd,.019,Fig. 6 (read from plot)
+31,66,5.0,Tb,.0175,Fig. 6 (read from plot)
+31,66,5.0,Dy,.015,Fig. 6 (read from plot)
+31,66,5.0,Ho,.0155,Fig. 6 (read from plot)
+31,66,5.0,Er,.014,Fig. 6 (read from plot)
+31,66,5.0,Tm,.0155,Fig. 6 (read from plot)
+31,66,5.0,Yb,.012,Fig. 6 (read from plot)
+31,66,5.0,Lu,.014,Fig. 6 (read from plot)
+42,85,1.0,La,.431,"Fig. 2, 3.0 M TCA, 18C6 (read from plot)"
+42,85,1.0,Ce,.361,"Fig. 2, 3.0 M TCA, 18C6 (read from plot)"
+42,85,1.0,Pr,.212,"Fig. 2, 3.0 M TCA, 18C6 (read from plot)"
+42,85,1.0,Eu,.123,"Fig. 2, 3.0 M TCA, 18C6 (read from plot)"
+42,85,1.0,Er,.103,"Fig. 2, 3.0 M TCA, 18C6 (read from plot)"
+42,87,1.0,La,.309,"Fig. 3, 3.0 M TCA, captioned DCH18C6 (read from plot)"
+42,87,1.0,Ce,.200,"Fig. 3, 3.0 M TCA, captioned DCH18C6 (read from plot)"
+42,87,1.0,Pr,.099,"Fig. 3, 3.0 M TCA, captioned DCH18C6 (read from plot)"
+42,87,1.0,Eu,.278,"Fig. 3, 3.0 M TCA, captioned DCH18C6 (read from plot)"
+42,87,1.0,Er,.080,"Fig. 3, 3.0 M TCA, captioned DCH18C6 (read from plot)"
+42,86,1.0,La,.180,"Fig. 4, 3.0 M TCA, captioned DB18C6 (read from plot)"
+42,86,1.0,Ce,.158,"Fig. 4, 3.0 M TCA, captioned DB18C6 (read from plot)"
+42,86,1.0,Pr,.094,"Fig. 4, 3.0 M TCA, captioned DB18C6 (read from plot)"
+42,86,1.0,Eu,.069,"Fig. 4, 3.0 M TCA, captioned DB18C6 (read from plot)"
+42,86,1.0,Er,.048,"Fig. 4, 3.0 M TCA, captioned DB18C6 (read from plot)"
+42,88,1.0,La,.095,"Fig. 5, 3.0 M TCA, DBP18C6 (read from plot)"
+42,88,1.0,Ce,.077,"Fig. 5, 3.0 M TCA, DBP18C6 (read from plot)"
+42,88,1.0,Pr,.043,"Fig. 5, 3.0 M TCA, DBP18C6 (read from plot)"
+42,88,1.0,Eu,.022,"Fig. 5, 3.0 M TCA, DBP18C6 (read from plot)"
+42,88,1.0,Er,.018,"Fig. 5, 3.0 M TCA, DBP18C6 (read from plot)"
+39,75,3.0,Eu,390,Table 1
+39,76,3.0,Eu,110,Table 1
+39,77,3.0,Eu,32.7,Table 1
